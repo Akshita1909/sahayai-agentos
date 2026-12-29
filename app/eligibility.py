@@ -21,5 +21,5 @@ def check_scheme(scheme, age, has_account, is_taxpayer):
     }
 
 
-def check_all(age, has_account, is_taxpayer):
-    return [check_scheme(s, age, has_account, is_taxpayer) for s in SCHEMES]
+def check_all(age, has_account, is_taxpayer, schemes=SCHEMES):
+    return [check_scheme(s, age, has_account, is_taxpayer) for s in schemes]
