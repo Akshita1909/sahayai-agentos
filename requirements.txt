@@ -5,3 +5,6 @@ httpx
 sqlalchemy
 psycopg[binary]
 python-dotenv
+pypdf
+rank-bm25
+sentence-transformers
